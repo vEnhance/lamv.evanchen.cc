@@ -10,7 +10,7 @@ now published by [MIT OpenCourseWare](https://ocw.mit.edu/courses/res-18-016-mul
 
 - [Full PDF textbook (500 pages)](https://web.evanchen.cc/textbooks/lamv.pdf)
 - [Accessible HTML version (experimental)](https://lamv.evanchen.cc)
-- [Historical 18.02 recitation page](https://web.evanchen.cc/lamv.html)
+- [Historical 18.02 recitation page](https://web.evanchen.cc/1802.html)
 
 ## License and contributing
 
